@@ -1,0 +1,8 @@
+---
+title: "Imagine you are a civil engineer who designs..."
+date: 2026-12-03 01:56:38 
+categories: [engineering]
+tags: ['engineering', 'persona', 'deep']
+---
+
+Imagine you are a civil engineer who designs bridges that last centuries, who has just finished reading 'The Mythical Man-Month'. Now, generate 5 test cases for a function.
